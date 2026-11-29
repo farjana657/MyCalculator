@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Calculator Result</title>
+
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Calculator Result</h1>
+
+    <div class="result-box">
+
+        <p>First Number:
+            <span th:text="${num1}"></span>
+        </p>
+
+        <p>Second Number:
+            <span th:text="${num2}"></span>
+        </p>
+
+        <p>Operation:
+            <span th:text="${operation}"></span>
+        </p>
+
+        <h2 th:if="${result != null}">
+            Result: <span th:text="${result}"></span>
+        </h2>
+
+        <p th:if="${error}" th:text="${error}" style="color: red;"></p>
+
+    </div>
+
+    <a href="/" class="back-button">Go Back</a>
+
+</div>
+
+</body>
+</html>
